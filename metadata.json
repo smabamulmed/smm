@@ -1,0 +1,6 @@
+{
+  "name": "KlipBooth",
+  "description": "Aplikasi photobooth modern untuk event, pernikahan, dan studio self-photo dengan template frame custom, filter estetik, cetak, QR info sesi, dan manajemen bisnis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">KlipBooth</string>
+    <string name="nav_booth">Booth</string>
+    <string name="nav_frames">Frame</string>
+    <string name="nav_gallery">Galeri</string>
+    <string name="nav_business">Bisnis</string>
+    <string name="cta_start_session">Mulai Sesi Foto</string>
+    <string name="camera_permission_title">Akses Kamera Diperlukan</string>
+    <string name="camera_permission_body">Izinkan KlipBooth menggunakan kamera untuk memotret sesi photobooth langsung, atau pilih foto dari galeri HP tanpa izin tambahan.</string>
+    <string name="action_grant_camera">Izinkan Kamera</string>
+    <string name="action_pick_gallery">Pilih dari Galeri</string>
+    <string name="action_save_strip">Simpan</string>
+    <string name="action_share_strip">Bagikan</string>
+    <string name="action_print_strip">Cetak</string>
+    <string name="action_qr_info">QR Sesi</string>
+    <string name="action_new_session">Sesi Baru</string>
+    <string name="cd_hero_studio">Interior studio photobooth KlipBooth modern</string>
+    <string name="cd_empty_gallery">Ilustrasi galeri photobooth kosong</string>
+    <string name="cd_captured_strip">Hasil strip foto booth</string>
+</resources>
